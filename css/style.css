@@ -1,0 +1,254 @@
+
+/* GENERAL STYLING */
+
+body {
+    background-color: #f5f1eb;
+    color: #292725;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* NAVIGATION */
+
+.responsivenav {
+    width: 85%;
+    margin: 0 auto;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d8cec4;
+    background-color: #292725;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #f5f1eb;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #f5f1eb;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    color: #d9a5ad;
+}
+
+.nav-background {
+    background-color: #292725;
+    width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* INTRODUCTION */
+
+.header {
+    width: 80%;
+    max-width: 1000px;
+    margin: 100px auto;
+    text-align: left;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.portrait {
+    width: 47%;
+    height: auto;
+    display: block;
+    margin-top: 2%;
+}
+
+.header h1 {
+    font-family: 'Roboto Serif', serif;
+    font-size: 4.5rem;
+    line-height: 1.15;
+    max-width: none;
+    margin-bottom: 30px;
+    color: #9b3548;
+    margin-top: 0;
+}
+
+.header p {
+    max-width: none;
+    font-size: 1.2rem;
+}
+
+
+/* MAIN CONTENT */
+
+section {
+    width: 80%;
+    max-width: 1000px;
+    margin: 100px auto;
+}
+
+section h2 {
+    font-family: 'Roboto Serif', serif;
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    color: #9b3548;
+}
+
+section p {
+    margin-bottom: 25px;
+    font-size: 1.05rem;
+}
+
+.feature-image {
+    width: 100%;
+    height: auto;
+    margin: 30px 0;
+}
+
+.poster-gallery {
+    display: flex;
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.poster-gallery img {
+    width: 50%;
+    height: auto;
+}
+
+.personal-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.personal-gallery img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* PROFESSIONAL WORK SECTION */
+
+.light {
+    width: 100%;
+    max-width: none;
+    background-color: #e9ded6;
+    padding: 80px 0;
+}
+
+.content {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.light h2 {
+    margin-top: 0;
+}
+
+
+/* QUOTE */
+
+em {
+    color: #9b3548;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #292725;
+    color: #f5f1eb;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 700px) {
+
+    .responsivenav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .header {
+        margin: 60px auto;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header h1 {
+        font-size: 2.8rem;
+    }
+
+    .header p {
+        font-size: 1rem;
+    }
+
+    section {
+        width: 85%;
+        margin: 60px auto;
+    }
+
+    section h2 {
+        font-size: 2rem;
+    }
+
+    section p {
+        font-size: 1rem;
+    }
+
+    .light {
+        padding: 50px 0;
+    }
+
+    .content {
+        width: 85%;
+    }
+
+    .portrait {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+    }
+
+    .poster-gallery {
+    flex-direction: column;
+}
+
+.poster-gallery img {
+    width: 100%;
+}
+
+}
