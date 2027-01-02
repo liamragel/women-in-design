@@ -12,7 +12,7 @@ This website explores April Greiman's early career, professional work and person
 
 ## Technologies Used
 - HTML
-- CSS3
+- CSS
 
 ## Author
 Liam Bryce Ragel
